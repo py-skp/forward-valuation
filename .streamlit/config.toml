@@ -1,0 +1,7 @@
+[client]
+showErrorDetails = true
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+font = "sans serif"

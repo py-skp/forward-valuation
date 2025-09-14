@@ -1,0 +1,14 @@
+# Core
+streamlit>=1.36,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+
+# Market data (Yahoo)
+yfinance>=0.2.40,<0.3
+requests>=2.31,<3
+
+# PDF export
+reportlab>=4.1,<5
+
+# Optional: speeds up table serialization in Streamlit
+pyarrow>=16,<19
